@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhimanadula Mani Bhushan | Portfolio</title>
+    <meta name="description" content="Professional portfolio of Bhimanadula Mani Bhushan, AI & Data Science student and full stack web developer.">
+    <meta name="keywords" content="Mani Bhushan, Full Stack Developer, React, Node.js, Portfolio, KL University">
+    <meta name="author" content="Bhimanadula Mani Bhushan">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a class="logo" href="#home">MB</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+    <div class="hero-card">
+        <div class="hero-text">
+            <p class="tag">Full Stack Web Development Intern</p>
+            <h1>Hi, I'm <span>Bhimanadula Mani Bhushan</span></h1>
+            <p class="subtitle">AI & Data Science student at KL University, building clean, responsive and useful web applications with frontend and backend technologies.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="resume.pdf" download class="btn-secondary">Download Resume</a>
+            </div>
+            <div class="quick-info">
+                <span>📍 Vijayawada, India</span>
+                <span>🎓 KL University</span>
+                <span>⭐ CGPA: 9.05</span>
+            </div>
+        </div>
+        <div class="hero-image-wrap">
+            <img src="profile.jpeg" alt="Bhimanadula Mani Bhushan profile photo" class="profile-img">
+        </div>
+    </div>
+</header>
+
+<main class="portfolio-content">
+    <section id="about" class="section-card">
+        <h2>About Me</h2>
+        <p>I am a B.Tech student specializing in Artificial Intelligence & Data Science at KL University. I enjoy creating web applications that are simple to use, visually clean and connected with real-world business needs.</p>
+        <p>My current focus is improving my skills in React, JavaScript, backend APIs, databases and deployment.</p>
+    </section>
+
+    <section id="skills" class="section-card">
+        <h2>Technical Skills</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <h3>Frontend</h3>
+                <ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li></ul>
+            </div>
+            <div class="skill-box">
+                <h3>Backend</h3>
+                <ul><li>Node.js</li><li>Express.js</li><li>Spring Boot</li><li>REST APIs</li></ul>
+            </div>
+            <div class="skill-box">
+                <h3>Database & Tools</h3>
+                <ul><li>MySQL</li><li>SQLite</li><li>Firebase</li><li>Git & GitHub</li></ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-card">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <article class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>A responsive portfolio website with resume download, profile section, skills, projects and contact form.</p>
+                <p><strong>Tech:</strong> HTML, CSS, JavaScript, Three.js</p>
+                <div class="project-links"><a href="#home">Live Preview</a></div>
+            </article>
+            <article class="project-card featured">
+                <h3>Client Lead Management System (Mini CRM)</h3>
+                <p>A full stack CRM app to manage leads, update status, add follow-up notes and track business workflow.</p>
+                <p><strong>Tech:</strong> React.js, Node.js, Express.js, SQLite</p>
+                <div class="project-links"><a href="https://github.com/2400080269/FUTURE_FS_02" target="_blank" rel="noopener">GitHub Repo</a></div>
+            </article>
+            <article class="project-card">
+                <h3>Student Management System</h3>
+                <p>A learning project using frontend and backend integration for adding and viewing student records.</p>
+                <p><strong>Tech:</strong> React, Spring Boot, MySQL</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="education" class="section-card">
+        <h2>Education</h2>
+        <div class="timeline-item">
+            <h3>B.Tech – Artificial Intelligence & Data Science</h3>
+            <p>KL University | 2024 – 2028</p>
+            <p>Current CGPA: 9.05</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section-card">
+        <h2>Contact Me</h2>
+        <div class="contact-grid">
+            <div>
+                <p><strong>Email:</strong> <a href="mailto:manibhushan7781@gmail.com">manibhushan7781@gmail.com</a></p>
+                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/manibhushan7781" target="_blank" rel="noopener">linkedin.com/in/manibhushan7781</a></p>
+                <p><strong>GitHub:</strong> <a href="https://github.com/2400080269" target="_blank" rel="noopener">github.com/2400080269</a></p>
+            </div>
+            <form id="contact-form" class="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="portfolio-footer">
+    <p>© 2026 Bhimanadula Mani Bhushan | Built for Future Interns Task 1</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+<script src="form.js"></script>
+</body>
+</html>
